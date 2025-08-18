@@ -1,0 +1,6 @@
+rootProject.name = 'condoentrega'
+include 'core'
+include 'infrastructure'
+include 'usecase'
+include 'application'
+
