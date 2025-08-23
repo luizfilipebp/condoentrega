@@ -1,4 +1,4 @@
-package br.com.fiap.application.gateway;
+package br.com.fiap.application.morador.gateway;
 
 import br.com.fiap.core.model.Morador;
 

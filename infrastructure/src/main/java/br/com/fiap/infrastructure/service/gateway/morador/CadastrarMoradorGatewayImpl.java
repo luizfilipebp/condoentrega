@@ -1,6 +1,6 @@
-package br.com.fiap.infrastructure.service.gateway;
+package br.com.fiap.infrastructure.service.gateway.morador;
 
-import br.com.fiap.application.gateway.CadastrarMoradorGateway;
+import br.com.fiap.application.morador.gateway.CadastrarMoradorGateway;
 import br.com.fiap.core.model.Morador;
 import br.com.fiap.infrastructure.mapper.MoradorMapper;
 import br.com.fiap.infrastructure.repository.MoradorRepository;

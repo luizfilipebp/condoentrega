@@ -1,6 +1,6 @@
-package br.com.fiap.infrastructure.dto;
+package br.com.fiap.infrastructure.dto.morador;
 
-public record MoradorGetRespBody(
+public record MoradorPatchRespBody(
         String telefone,
         String numeroApartamento,
         String nome

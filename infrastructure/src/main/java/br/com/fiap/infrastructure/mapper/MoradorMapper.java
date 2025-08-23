@@ -1,9 +1,9 @@
 package br.com.fiap.infrastructure.mapper;
 
 import br.com.fiap.core.model.Morador;
-import br.com.fiap.infrastructure.dto.MoradorGetRespBody;
-import br.com.fiap.infrastructure.dto.MoradorPatchRespBody;
-import br.com.fiap.infrastructure.dto.MoradorPostReqBody;
+import br.com.fiap.infrastructure.dto.morador.MoradorGetRespBody;
+import br.com.fiap.infrastructure.dto.morador.MoradorPatchRespBody;
+import br.com.fiap.infrastructure.dto.morador.MoradorPostReqBody;
 import br.com.fiap.infrastructure.entity.MoradorEntity;
 import org.mapstruct.Mapper;
 import org.mapstruct.factory.Mappers;

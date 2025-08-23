@@ -1,8 +1,8 @@
 package br.com.fiap.infrastructure.controller;
 
-import br.com.fiap.infrastructure.dto.MoradorGetRespBody;
-import br.com.fiap.infrastructure.dto.MoradorPatchRespBody;
-import br.com.fiap.infrastructure.dto.MoradorPostReqBody;
+import br.com.fiap.infrastructure.dto.morador.MoradorGetRespBody;
+import br.com.fiap.infrastructure.dto.morador.MoradorPatchRespBody;
+import br.com.fiap.infrastructure.dto.morador.MoradorPostReqBody;
 import br.com.fiap.infrastructure.mapper.MoradorMapper;
 import br.com.fiap.usecase.morador.AlterarMoradorUseCase;
 import br.com.fiap.usecase.morador.BuscarMoradorUseCase;
@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.*;
 import java.net.URI;
 
 @RestController
-@RequestMapping("/api/morador")
+@RequestMapping("/api/funcionario")
 @RequiredArgsConstructor
 public class MoradorController {
 
@@ -46,6 +46,6 @@ public class MoradorController {
     }
 
     private URI criarUri(String telefone) {
-        return URI.create("/api/morador/" + telefone);
+        return URI.create("/api/funcionario/" + telefone);
     }
 }

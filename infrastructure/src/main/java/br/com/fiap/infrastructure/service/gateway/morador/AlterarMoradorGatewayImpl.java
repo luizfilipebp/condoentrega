@@ -1,9 +1,8 @@
-package br.com.fiap.infrastructure.service.gateway;
+package br.com.fiap.infrastructure.service.gateway.morador;
 
-import br.com.fiap.application.exception.MoradorNaoCadastradoException;
-import br.com.fiap.application.gateway.AlterarMoradorGateway;
+import br.com.fiap.application.morador.exception.MoradorNaoCadastradoException;
+import br.com.fiap.application.morador.gateway.AlterarMoradorGateway;
 import br.com.fiap.core.model.Morador;
-import br.com.fiap.infrastructure.entity.MoradorEntity;
 import br.com.fiap.infrastructure.mapper.MoradorMapper;
 import br.com.fiap.infrastructure.repository.MoradorRepository;
 import jakarta.transaction.Transactional;

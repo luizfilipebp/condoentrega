@@ -1,7 +1,7 @@
-package br.com.fiap.application.usecaseimpl;
+package br.com.fiap.application.morador.usecaseimpl;
 
-import br.com.fiap.application.exception.MoradorNaoCadastradoException;
-import br.com.fiap.application.gateway.AlterarMoradorGateway;
+import br.com.fiap.application.morador.exception.MoradorNaoCadastradoException;
+import br.com.fiap.application.morador.gateway.AlterarMoradorGateway;
 import br.com.fiap.core.model.Morador;
 import br.com.fiap.usecase.morador.AlterarMoradorUseCase;
 import br.com.fiap.usecase.morador.BuscarMoradorUseCase;

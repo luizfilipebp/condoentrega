@@ -1,11 +1,11 @@
 package br.com.fiap.infrastructure.config;
 
-import br.com.fiap.application.gateway.AlterarMoradorGateway;
-import br.com.fiap.application.gateway.BuscarMoradorGateway;
-import br.com.fiap.application.gateway.CadastrarMoradorGateway;
-import br.com.fiap.application.usecaseimpl.AlterarMoradorUseCaseImpl;
-import br.com.fiap.application.usecaseimpl.BuscarMoradorUseCaseImpl;
-import br.com.fiap.application.usecaseimpl.CadastrarMoradorUseCaseImpl;
+import br.com.fiap.application.morador.gateway.AlterarMoradorGateway;
+import br.com.fiap.application.morador.gateway.BuscarMoradorGateway;
+import br.com.fiap.application.morador.gateway.CadastrarMoradorGateway;
+import br.com.fiap.application.morador.usecaseimpl.AlterarMoradorUseCaseImpl;
+import br.com.fiap.application.morador.usecaseimpl.BuscarMoradorUseCaseImpl;
+import br.com.fiap.application.morador.usecaseimpl.CadastrarMoradorUseCaseImpl;
 import br.com.fiap.usecase.morador.AlterarMoradorUseCase;
 import br.com.fiap.usecase.morador.BuscarMoradorUseCase;
 import br.com.fiap.usecase.morador.CadastrarMoradorUseCase;

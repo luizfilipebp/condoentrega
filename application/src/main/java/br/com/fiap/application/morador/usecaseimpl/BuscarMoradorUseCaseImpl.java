@@ -1,6 +1,6 @@
-package br.com.fiap.application.usecaseimpl;
+package br.com.fiap.application.morador.usecaseimpl;
 
-import br.com.fiap.application.gateway.BuscarMoradorGateway;
+import br.com.fiap.application.morador.gateway.BuscarMoradorGateway;
 import br.com.fiap.core.model.Morador;
 import br.com.fiap.usecase.morador.BuscarMoradorUseCase;
 

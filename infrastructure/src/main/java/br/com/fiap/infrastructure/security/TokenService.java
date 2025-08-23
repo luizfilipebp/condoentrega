@@ -16,12 +16,12 @@ import java.time.ZoneOffset;
         @Value("${api.security.token.secret}")
         private String secret;
 
-        public String generateToken() {
+        public String generateToken(String username) {
             try {
                 Algorithm algorithm = Algorithm.HMAC256(secret);
                 return JWT.create()
                         .withIssuer("auth-api")
-//                        .withSubject(user.getLogin())
+                        .withSubject(username)
                         .withExpiresAt(genExpirationDate())
                         .sign(algorithm);
             } catch (JWTCreationException exception) {
