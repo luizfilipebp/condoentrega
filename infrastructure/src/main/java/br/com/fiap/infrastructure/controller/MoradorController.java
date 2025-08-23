@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.*;
 import java.net.URI;
 
 @RestController
-@RequestMapping("/api/funcionario")
+@RequestMapping("/api/morador")
 @RequiredArgsConstructor
 public class MoradorController {
 
@@ -46,6 +46,6 @@ public class MoradorController {
     }
 
     private URI criarUri(String telefone) {
-        return URI.create("/api/funcionario/" + telefone);
+        return URI.create("/api/morador/" + telefone);
     }
 }
