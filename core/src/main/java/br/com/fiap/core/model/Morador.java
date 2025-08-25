@@ -1,5 +1,6 @@
 package br.com.fiap.core.model;
 
+import br.com.fiap.core.exception.ApartamentoInvalidoException;
 import br.com.fiap.core.exception.TelefoneInvalidoException;
 
 import java.util.Objects;
@@ -12,7 +13,7 @@ public class Morador {
 
     public Morador(String telefone, String numeroApartamento, String nome, String senha) {
         this.telefone = validarTelefone(telefone);
-        this.numeroApartamento = numeroApartamento;
+        this.numeroApartamento = validarApartamento(numeroApartamento);
         this.nome = nome;
         this.senha = senha;
     }
@@ -30,7 +31,7 @@ public class Morador {
     }
 
     public void setNumeroApartamento(String numeroApartamento) {
-        this.numeroApartamento = numeroApartamento;
+        this.numeroApartamento = validarApartamento(numeroApartamento);
     }
 
     public String getNome() {
@@ -71,5 +72,13 @@ public class Morador {
         }
 
         return telefone;
+    }
+
+    public static String validarApartamento(String numeroApartamento) {
+        if (numeroApartamento == null || numeroApartamento.isBlank()) {
+            throw new ApartamentoInvalidoException("Número do apartamento inválido");
+        }
+
+        return numeroApartamento;
     }
 }
