@@ -1,29 +1,29 @@
 package br.com.fiap.core.model;
 
 import br.com.fiap.core.exception.ApartamentoInvalidoException;
-import br.com.fiap.core.exception.TelefoneInvalidoException;
+import br.com.fiap.core.exception.EmailInvalidoException;
 
 import java.util.Objects;
 
 public class Morador {
-    private String telefone;
+    private String email;
     private String numeroApartamento;
     private String nome;
     private String senha;
 
-    public Morador(String telefone, String numeroApartamento, String nome, String senha) {
-        this.telefone = validarTelefone(telefone);
+    public Morador(String email, String numeroApartamento, String nome, String senha) {
+        this.email = validarEmail(email);
         this.numeroApartamento = validarApartamento(numeroApartamento);
         this.nome = nome;
         this.senha = senha;
     }
 
-    public String getTelefone() {
-        return telefone;
+    public String getEmail() {
+        return email;
     }
 
-    public void setTelefone(String telefone) {
-        this.telefone = telefone;
+    public void setEmail(String email) {
+        this.email = email;
     }
 
     public String getNumeroApartamento() {
@@ -54,24 +54,24 @@ public class Morador {
     public boolean equals(Object o) {
         if (o == null || getClass() != o.getClass()) return false;
         Morador morador = (Morador) o;
-        return Objects.equals(telefone, morador.telefone);
+        return Objects.equals(email, morador.email);
     }
 
     @Override
     public int hashCode() {
-        return Objects.hashCode(telefone);
+        return Objects.hashCode(email);
     }
 
 
-    public static String validarTelefone(String telefone) {
-        if (telefone == null || telefone.trim().isEmpty()) {
-            throw new TelefoneInvalidoException("O telefone não pode ser nulo ou vazio.");
+    public static String validarEmail(String email) {
+        if (email == null || email.trim().isEmpty()) {
+            throw new EmailInvalidoException("O email não pode ser nulo ou vazio.");
         }
-        if (!telefone.matches("\\d{10,11}")) { // Exemplo de validação simples para 10 ou 11 dígitos
-            throw new TelefoneInvalidoException("O telefone deve conter apenas números e ter 10 ou 11 dígitos.");
+        if (!email.matches("\\d{10,11}")) { // Exemplo de validação simples para 10 ou 11 dígitos
+            throw new EmailInvalidoException("O email deve conter apenas números e ter 10 ou 11 dígitos.");
         }
 
-        return telefone;
+        return email;
     }
 
     public static String validarApartamento(String numeroApartamento) {

@@ -1,6 +1,6 @@
 package br.com.fiap.infrastructure.entity;
 
-import br.com.fiap.core.model.Cargo;
+import br.com.fiap.core.model.enums.Cargo;
 import jakarta.persistence.*;
 import lombok.Data;
 

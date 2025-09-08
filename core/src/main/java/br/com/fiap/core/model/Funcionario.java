@@ -3,6 +3,7 @@ package br.com.fiap.core.model;
 import br.com.fiap.core.exception.CargoInvalidoException;
 import br.com.fiap.core.exception.LoginInvalidoException;
 import br.com.fiap.core.exception.SenhaInvalidaException;
+import br.com.fiap.core.model.enums.Cargo;
 
 import java.util.Objects;
 

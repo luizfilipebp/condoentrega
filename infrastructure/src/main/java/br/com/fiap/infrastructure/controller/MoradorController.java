@@ -25,7 +25,7 @@ public class MoradorController {
 
     @GetMapping
     public ResponseEntity<MoradorGetRespBody> buscarMorador(@RequestParam String telefone) {
-        return buscarMoradorUseCase.buscarMoradorPorTelefone(telefone)
+        return buscarMoradorUseCase.buscarMoradorPorEmail(telefone)
                 .map(morador -> ResponseEntity.ok(moradorMapper.toMoradorGetRespBody(morador)))
                 .orElse(ResponseEntity.notFound().build());
     }
@@ -33,7 +33,7 @@ public class MoradorController {
     @PostMapping
     public ResponseEntity<Void> criarMorador(@RequestBody MoradorPostReqBody moradorDTO) {
         var morador = cadastrarMoradorUseCase.cadastrarMorador(moradorMapper.toMorador(moradorDTO));
-        return ResponseEntity.created(criarUri(morador.getTelefone())).build();
+        return ResponseEntity.created(criarUri(morador.getEmail())).build();
     }
 
     @PatchMapping("/{telefoneCadastrado}")

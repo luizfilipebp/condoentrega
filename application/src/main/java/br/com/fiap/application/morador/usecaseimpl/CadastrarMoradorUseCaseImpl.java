@@ -18,8 +18,8 @@ public class CadastrarMoradorUseCaseImpl implements CadastrarMoradorUseCase {
 
     @Override
     public Morador cadastrarMorador(Morador morador) {
-        if (buscarMoradorUseCase.buscarMoradorPorTelefone(morador.getTelefone()).isPresent()) {
-            throw new MoradorJaCadastradoException("Morador já cadastrado com o telefone: " + morador.getTelefone());
+        if (buscarMoradorUseCase.buscarMoradorPorEmail(morador.getEmail()).isPresent()) {
+            throw new MoradorJaCadastradoException("Morador já cadastrado com o telefone: " + morador.getEmail());
         }
 
         return cadastrarMoradorGateway.cadastrarMorador(morador);

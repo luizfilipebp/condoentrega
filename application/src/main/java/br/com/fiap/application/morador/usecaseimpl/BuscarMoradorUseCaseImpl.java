@@ -15,7 +15,7 @@ public class BuscarMoradorUseCaseImpl implements BuscarMoradorUseCase {
     }
 
     @Override
-    public Optional<Morador> buscarMoradorPorTelefone(String telefone) {
-        return gateway.buscarMoradorPorTelefone(Morador.validarTelefone(telefone));
+    public Optional<Morador> buscarMoradorPorEmail(String telefone) {
+        return gateway.buscarMoradorPorTelefone(Morador.validarEmail(telefone));
     }
 }

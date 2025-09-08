@@ -18,7 +18,7 @@ public class AlterarMoradorUseCaseImpl implements AlterarMoradorUseCase {
 
     @Override
     public Morador alterarMorador(String tefoneCadastrado, Morador morador) {
-        buscarMoradorUseCase.buscarMoradorPorTelefone(tefoneCadastrado).orElseThrow(() -> new MoradorNaoCadastradoException(
+        buscarMoradorUseCase.buscarMoradorPorEmail(tefoneCadastrado).orElseThrow(() -> new MoradorNaoCadastradoException(
                 "Morador não cadastrado com o telefone: " + tefoneCadastrado + ". Não é possível alterar os dados."
         ));
 
