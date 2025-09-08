@@ -27,6 +27,19 @@ public class EncomendaController {
         return ResponseEntity.created(criarUri(saved.getCodRastreio())).build();
     }
 
+
+    @PostMapping("/baixar/{codRastreio}/{retirante}/{idPorteiro}")
+    public ResponseEntity<Void> baixarEncomenda(
+            @PathVariable String codRastreio,
+            @PathVariable String retirante,
+            @PathVariable String idPorteiro
+    ) {
+        baixarEncomenda.registrarRetirada(codRastreio, retirante, idPorteiro);
+        return ResponseEntity.created(criarUri(codRastreio)).build();
+    }
+
+
+
     private URI criarUri(String codRastreio) {
         return URI.create("/api/funcionario/" + codRastreio);
     }
