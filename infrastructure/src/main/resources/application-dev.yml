@@ -31,3 +31,8 @@ springdoc:
   swagger-ui:
     enabled: true
     path: /swagger-ui.html
+
+api:
+  security:
+    token:
+      secret: seu-segredo-aqui
